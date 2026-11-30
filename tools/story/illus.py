@@ -148,3 +148,18 @@ def anchor(style, color=S):
 <circle cx="100" cy="34" r="18"/><line x1="100" y1="52" x2="100" y2="186"/><line x1="66" y1="84" x2="134" y2="84"/>
 <path d="M30 130 C 36 172, 70 190, 100 190 C 130 190, 164 172, 170 130"/><path d="M20 140 L30 126 L44 140"/><path d="M156 140 L170 126 L180 140"/></g>"""
     return wrap(b, "0 0 200 210", style)
+
+
+def bounce_ball(style, ball="#e2674f", line=S, gap=True):
+    """Ball dropped from a dashed start line, bounced back but stopped short of it (第 6 期)."""
+    b = f"""
+<line x1="10" y1="40" x2="330" y2="40" stroke="{line}" stroke-width="5" stroke-dasharray="14 10" stroke-linecap="round"/>
+<circle cx="44" cy="40" r="26" fill="none" stroke="{line}" stroke-width="4" stroke-dasharray="7 6" opacity=".8"/>
+<g fill="{line}" opacity=".7">{''.join(f'<circle cx="{44 + 112*t:.1f}" cy="{40 + 170*t*t:.1f}" r="4"/>' for t in [i/9 for i in range(1, 10)])}
+{''.join(f'<circle cx="{156 + 104*t:.1f}" cy="{210 - 120*(1-(1-t)*(1-t)):.1f}" r="4"/>' for t in [i/8 for i in range(1, 8)])}</g>
+<rect x="10" y="236" width="320" height="8" rx="4" fill="{line}" opacity=".5"/>
+<circle cx="262" cy="92" r="30" fill="{ball}"/>
+<g fill="none" stroke="#9c3f2e" stroke-width="3.5"><circle cx="262" cy="92" r="30"/><line x1="232" y1="92" x2="292" y2="92"/>
+<path d="M245 68 C 256 82, 256 102, 245 116"/><path d="M279 68 C 268 82, 268 102, 279 116"/></g>
+{f'<path d="M306 40 H318 V62 H306" fill="none" stroke="{line}" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>' if gap else ''}"""
+    return wrap(b, "0 0 340 250", style)
