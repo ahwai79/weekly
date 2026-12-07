@@ -163,3 +163,17 @@ def bounce_ball(style, ball="#e2674f", line=S, gap=True):
 <path d="M245 68 C 256 82, 256 102, 245 116"/><path d="M279 68 C 268 82, 268 102, 279 116"/></g>
 {f'<path d="M306 40 H318 V62 H306" fill="none" stroke="{line}" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>' if gap else ''}"""
     return wrap(b, "0 0 340 250", style)
+
+
+def house(style, body="#e2674f", roof="#9c3f2e"):
+    b = f"""<rect x="16" y="44" width="68" height="52" fill="{body}"/><path d="M4 50 L50 8 L96 50 Z" fill="{roof}"/><rect x="42" y="66" width="16" height="30" fill="{D}"/><rect x="64" y="56" width="12" height="10" fill="{S}"/>"""
+    return wrap(b, "0 0 100 100", style)
+
+
+def stairs_house(style, step=S, house="#e2674f", roof="#9c3f2e", dashed=S):
+    b = f"""<g fill="{step}"><rect x="10" y="170" width="80" height="70" rx="4"/><rect x="90" y="120" width="80" height="120" rx="4"/><rect x="170" y="70" width="80" height="170" rx="4"/></g>
+<path d="M250 70 V20 H330 V240" fill="none" stroke="{dashed}" stroke-width="5" stroke-dasharray="12 9" stroke-linecap="round"/>
+<text x="290" y="150" text-anchor="middle" style="{FONT};font-weight:900;font-size:64px" fill="{house}">？</text>
+<rect x="186" y="34" width="48" height="36" fill="{house}"/><path d="M178 38 L210 10 L242 38 Z" fill="{roof}"/>
+<rect x="203" y="50" width="14" height="20" fill="{D}"/>"""
+    return wrap(b, "0 0 340 250", style)

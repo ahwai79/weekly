@@ -1,0 +1,720 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="一分鐘看懂本週市場：環球視野，基本面為本。">
+<meta property="og:type" content="article">
+<meta property="og:title" content="阿維每週市場筆記｜第 7 期（存檔）">
+<meta property="og:description" content="一分鐘看懂本週市場，以及它和你的存款、供樓、投資有甚麼關係。">
+<meta property="og:image" content="https://ahwai79.github.io/weekly/issues/og/2026-12-07.png">
+<meta property="og:url" content="https://ahwai79.github.io/weekly/issues/2026-12-07.html">
+<style>:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
+<title>阿維每週市場筆記</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=Fustat:wght@500;600;700;800&display=swap">
+<style>
+/* Layout: one narrow reading column, like a printed client letter, with infographic touches: icon chips, bars, gauges and a gently animated hero. Colours and type follow the Team Servant design system (deep green, light green, dark blue, sand). */
+:root{
+  --bg:#F7F5F2; --paper:#FFFFFF; --ink:#161616; --muted:#566468; --line:#DFE6E2;
+  --accent:#05414C; --accent-soft:#D4E0D9;
+  --ok:#2F7A4C; --ok-soft:#E3F1E8; --warn:#A86B00; --warn-soft:#FBF0D9; --bad:#A63A32; --bad-soft:#F7E3E1;
+  --track:#ECE6DC;
+  --bar-hi:#05414C; --bar-lo:#8DB0A9; --bar-warm:#C49A63; --bar-old:#A9C1BA;
+  --serif:"Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif;
+  --sans:"Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif;
+  --mono:"Fustat","Noto Sans TC",system-ui,sans-serif;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#06262D; --paper:#0B3239; --ink:#F2F5F3; --muted:#A9BDB8; --line:#1C4A52;
+  --accent:#D4E0D9; --accent-soft:#11414A;
+  --ok:#7FCB98; --ok-soft:#1B2E23; --warn:#E6B65A; --warn-soft:#33291A; --bad:#EE8F86; --bad-soft:#3A2220;
+  --track:#173F47;
+  --bar-hi:#D4E0D9; --bar-lo:#5E8F89; --bar-warm:#E0B987; --bar-old:#2F5E64;
+  color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#06262D; --paper:#0B3239; --ink:#F2F5F3; --muted:#A9BDB8; --line:#1C4A52;
+  --accent:#D4E0D9; --accent-soft:#11414A;
+  --ok:#7FCB98; --ok-soft:#1B2E23; --warn:#E6B65A; --warn-soft:#33291A; --bad:#EE8F86; --bad-soft:#3A2220;
+  --track:#173F47;
+  --bar-hi:#D4E0D9; --bar-lo:#5E8F89; --bar-warm:#E0B987; --bar-old:#2F5E64;
+  color-scheme:dark}
+body{background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.75;-webkit-font-smoothing:antialiased}
+.wrap{max-width:640px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:20px 40px;display:flex;flex-direction:column;gap:22px}
+svg.i{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none}
+
+/* masthead */
+.mast{display:flex;align-items:center;gap:14px;padding-bottom:16px;border-bottom:1px solid var(--line)}
+.avatar{width:44px;height:44px;border-radius:50%;background:var(--accent);flex:none;overflow:hidden}
+.avatar img{width:100%;height:100%;object-fit:cover;display:block}
+.mast-text{min-width:0}
+.brand{font-family:var(--serif);font-weight:700;font-size:19px;letter-spacing:.02em;line-height:1.3}
+.issue{font-size:13px;color:var(--muted);letter-spacing:.04em}
+
+/* hero */
+.hero{margin:0;display:flex;flex-direction:column;gap:6px}
+.hero canvas{display:block;width:100%;max-width:100%;aspect-ratio:16/9;border-radius:14px;background:#05414C}
+.hero figcaption{font-size:12.5px;color:var(--muted);letter-spacing:.03em}
+
+/* one-minute summary */
+.simple{background:var(--accent-soft);border-radius:16px;padding:18px 14px;display:flex;flex-direction:column;gap:12px}
+.simple h2{font-family:var(--serif);font-size:20px;line-height:1.4;margin:0 2px;text-wrap:balance}
+.simple-list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px}
+.simple-list li{background:var(--paper);border-radius:12px;padding:14px;display:grid;grid-template-columns:44px minmax(0,1fr);gap:10px 12px;align-items:center}
+.simple-list li > div{display:contents}
+.ico{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;color:#fff}
+.ico.c1{background:#132F4C;color:#E9E0D3} .ico.c2{background:#D4E0D9;color:#05414C} .ico.c3{background:#E9E0D3;color:#132F4C} .ico.c4{background:#05414C;color:#D4E0D9}
+.simple-list .head{display:flex;align-items:center;justify-content:space-between;gap:6px 8px;flex-wrap:wrap;min-width:0}
+.simple-list .tag{font-weight:700;font-size:16px}
+.chip{font-family:var(--sans);font-size:13px;font-weight:600;border-radius:999px;padding:2px 10px;background:var(--accent-soft);color:var(--accent);white-space:nowrap}
+.chip.warn{background:var(--warn-soft);color:var(--warn)} .chip.bad{background:var(--bad-soft);color:var(--bad)}
+.simple-list p{grid-column:1 / -1;margin:0;font-size:16.5px;line-height:1.75}
+.simple-more{margin:0 2px;font-size:14px;color:var(--accent);font-weight:700;display:flex;align-items:center;gap:6px}
+.simple-more svg{width:18px;height:18px;animation:nudge 1.6s ease-in-out infinite}
+@keyframes nudge{0%,100%{transform:translateY(0)}50%{transform:translateY(4px)}}
+
+/* lead */
+.lead h1{font-family:var(--serif);font-weight:700;font-size:clamp(26px,7vw,34px);line-height:1.3;margin:0 0 10px;text-wrap:balance}
+.lead p{margin:0;color:var(--muted)}
+.section-label{font-size:12px;letter-spacing:.14em;color:var(--accent);font-weight:700;margin:0 0 10px}
+
+/* life cards */
+.life-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+@media (max-width:520px){.life-grid{grid-template-columns:1fr}}
+.life-card{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:16px;display:flex;flex-direction:column;gap:10px;min-width:0}
+.life-card .top{display:flex;align-items:center;gap:10px}
+.life-card .top .ico{width:40px;height:40px;border-radius:11px}
+.life-card h3{font-family:var(--serif);font-size:18px;margin:0}
+.life-card .cap{font-size:12.5px;color:var(--muted);margin:0;line-height:1.5}
+.life-card p{margin:0}
+.bars{display:flex;flex-direction:column;gap:8px;margin:0;padding:0;list-style:none}
+.bars li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 10px;font-size:13.5px;align-items:baseline}
+.bars .val{font-family:var(--mono);font-weight:600}
+.bars .track{grid-column:1 / -1;height:10px;border-radius:999px;background:var(--track);overflow:hidden}
+.bars .fill{display:block;height:100%;width:var(--w);border-radius:999px;background:var(--bar-hi);transform-origin:left;transition:transform 1.1s cubic-bezier(.2,.8,.2,1)}
+.bars .fill.lo{background:var(--bar-lo)} .bars .fill.alt{background:var(--bar-warm)} .bars .fill.soft{background:var(--bar-old)}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.stat{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:12px;min-width:0;display:grid;align-content:start;grid-template-columns:auto minmax(0,1fr);gap:4px 10px;align-items:center}
+.stat .ico{width:34px;height:34px;border-radius:10px;background:#D4E0D9;color:#05414C;grid-row:span 2}
+.stat:nth-child(4n+2) .ico{background:#E9E0D3;color:#132F4C} .stat:nth-child(4n+3) .ico{background:#132F4C;color:#E9E0D3} .stat:nth-child(4n+4) .ico{background:#05414C;color:#D4E0D9}
+.stat .ico svg{width:20px;height:20px}
+.stat .k{font-size:13px;color:var(--muted);line-height:1.4}
+.stat .v{font-family:var(--mono);font-weight:600;font-size:clamp(18px,4.8vw,22px);line-height:1.3}
+.stat .d{grid-column:1 / -1;font-family:var(--sans);font-size:13px;display:inline-flex;align-items:center;gap:6px;justify-self:start;border-radius:999px;padding:1px 10px}
+.d.down{color:var(--bad);background:var(--bad-soft)} .d.up{color:var(--warn);background:var(--warn-soft)} .d.flat{color:var(--muted);background:var(--track)}
+@media (max-width:360px){.stats{grid-template-columns:1fr}}
+/* trend sparkline inside stat cards (1 年 / 5 年) */
+.stats-head{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.stats-head .section-label{margin:0}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:999px;padding:2px;background:var(--paper)}
+.seg button{font:600 12.5px/1 var(--sans);border:0;background:none;color:var(--muted);padding:6px 12px;border-radius:999px;cursor:pointer;min-height:30px}
+.seg button[aria-pressed="true"]{background:var(--accent);color:var(--paper)}
+.seg button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.spark{grid-column:1 / -1;margin-top:6px;position:relative}
+.spark svg{display:block;width:100%;height:64px;overflow:visible;touch-action:pan-y}
+.spark .ln{fill:none;stroke:var(--accent);stroke-width:2;vector-effect:non-scaling-stroke;stroke-linejoin:round;stroke-linecap:round}
+.spark .base{stroke:var(--muted);stroke-width:1;stroke-dasharray:3 3;opacity:.5;vector-effect:non-scaling-stroke}
+.spark .ar{fill:var(--accent);opacity:.10}
+.spark .cur{stroke:var(--muted);stroke-width:1;vector-effect:non-scaling-stroke;opacity:0}
+.spark.hover .cur{opacity:.6}
+.spark .dot{position:absolute;width:8px;height:8px;margin:-4px 0 0 -4px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 3px var(--paper);pointer-events:none}
+.spark .meta{display:flex;justify-content:space-between;gap:6px;white-space:nowrap;font-size:11.5px;color:var(--muted);margin-top:4px;line-height:1.4}
+.spark .meta b{font-family:var(--mono);font-weight:600;color:var(--ink)}
+.spark-note{font-size:12px;color:var(--muted);margin:8px 2px 0;line-height:1.6}
+.js-anim .spark .ln{transition:none}
+
+
+/* thermometer with gauges */
+.thermo{background:var(--paper);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.thermo-head{padding:16px 16px 4px}
+.thermo-head h2{font-family:var(--serif);font-size:21px;margin:0}
+.thermo-head p{margin:2px 0 0;font-size:14px;color:var(--muted)}
+.legend{display:flex;gap:12px;flex-wrap:wrap;font-size:12px;color:var(--muted);margin-top:6px}
+.legend span{display:inline-flex;align-items:center;gap:5px}
+.legend i{width:10px;height:10px;border-radius:50%;display:inline-block}
+.row{display:grid;grid-template-columns:92px minmax(0,1fr);gap:12px;padding:16px;border-top:1px solid var(--line)}
+.row:first-of-type{border-top:0}
+.gauge{display:flex;flex-direction:column;align-items:center;gap:4px}
+.gauge svg{width:92px;height:56px;overflow:visible}
+.gauge .seg{fill:none;stroke-width:9;stroke-linecap:butt}
+.gauge .needle{transform-box:view-box;transform-origin:60px 60px;transform:rotate(-90deg);transition:transform 1.3s cubic-bezier(.3,1.35,.5,1)}
+.gauge.in .needle{transform:rotate(var(--a))}
+.gauge .name{font-family:var(--serif);font-weight:700;font-size:17px;line-height:1.2}
+.pill{font-size:12px;font-weight:700;border-radius:999px;padding:2px 10px;white-space:nowrap;display:inline-flex;align-items:center;gap:5px}
+.pill::before{content:"";width:8px;height:8px;border-radius:50%;background:currentColor}
+.pill.ok{color:var(--ok);background:var(--ok-soft)} .pill.warn{color:var(--warn);background:var(--warn-soft)} .pill.bad{color:var(--bad);background:var(--bad-soft)}
+.row p{margin:0;min-width:0}
+.num{font-family:var(--mono);font-weight:500}
+
+/* mood */
+.mood{display:grid;grid-template-columns:56px minmax(0,1fr);gap:14px;align-items:start;background:var(--warn-soft);border-radius:14px;padding:16px}
+.mood .wx{width:56px;height:56px;color:var(--warn)}
+.mood .wx .drop{animation:rain 1.4s linear infinite}
+.mood .wx .drop:nth-of-type(2){animation-delay:.45s} .mood .wx .drop:nth-of-type(3){animation-delay:.9s}
+@keyframes rain{0%{transform:translateY(-3px);opacity:0}30%{opacity:1}100%{transform:translateY(6px);opacity:0}}
+.mood h3,.view h3{font-family:var(--serif);font-size:18px;margin:0 0 4px}
+.mood p{margin:0;color:var(--ink)}
+
+/* view + calendar tiles */
+.view{background:var(--accent-soft);border-radius:14px;padding:18px 16px}
+.view p{margin:0 0 12px}
+.watch{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px}
+.watch li{display:grid;grid-template-columns:62px minmax(0,1fr);gap:12px;align-items:center;background:var(--paper);border-radius:12px;padding:10px}
+.cal{border-radius:9px;overflow:hidden;border:1px solid var(--line);text-align:center;background:var(--paper);line-height:1.2}
+.cal .m{display:block;background:var(--accent);color:var(--paper);font-size:11px;font-weight:700;padding:2px 0;letter-spacing:.06em}
+.cal .dd{display:block;font-family:var(--mono);font-weight:600;font-size:16px;padding:5px 0 4px}
+
+/* special issue: reasons box */
+.why{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:18px 16px}
+.why .watch li{background:var(--accent-soft)}
+.watch .ico{justify-self:center}
+.watch strong{color:var(--ink)}
+
+/* contact */
+.cta{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:18px 16px;display:flex;flex-direction:column;gap:12px}
+.cta h3{font-family:var(--serif);font-size:19px;margin:0}
+.cta p{margin:0;color:var(--muted)}
+.cta-top{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 14px;align-items:center}
+.cta-top h3{margin-bottom:4px}
+.cta-photo{width:120px;height:120px;border-radius:50%;overflow:hidden;flex:none;border:3px solid var(--accent-soft);background:var(--accent)}
+.cta-photo img{width:100%;height:100%;object-fit:cover;display:block}
+@media (max-width:400px){.cta-photo{width:100px;height:100px}}
+.cta-actions{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.btn{display:inline-flex;align-items:center;gap:8px;background:var(--accent);color:var(--paper);text-decoration:none;font-weight:700;border-radius:999px;padding:11px 20px;border:0;font-size:16px;font-family:var(--sans);cursor:pointer}
+.btn svg{width:20px;height:20px}
+.btn.wa{background:#05414C;color:#fff}
+.btn.ghost{background:transparent;color:var(--accent);border:1.5px solid var(--accent);padding:9.5px 18px}
+.btn:focus-visible,.copy:focus-visible{outline:3px solid var(--warn);outline-offset:2px}
+.phone{font-family:var(--mono);font-size:15px;user-select:all}
+.copy{background:none;border:1px solid var(--line);color:var(--ink);border-radius:999px;padding:6px 12px;font-size:13px;cursor:pointer;font-family:var(--sans)}
+.fine{font-size:12.5px;line-height:1.7;color:var(--muted);border-top:1px solid var(--line);padding-top:16px;display:flex;flex-direction:column;gap:10px}
+.fine strong{color:var(--ink)}
+.fine a{color:var(--muted)}
+.src{margin:0;padding-left:1.1em}
+
+/* scroll reveal: only armed by script, so the page reads fine without it */
+.js-anim .rv{opacity:0;transform:translateY(16px);transition:opacity .7s ease,transform .7s ease}
+.js-anim .rv.in{opacity:1;transform:none}
+.js-anim .bars .fill{transform:scaleX(0)}
+.js-anim .in .bars .fill,.js-anim .bars.in .fill{transform:scaleX(1)}
+@media (prefers-reduced-motion: reduce){
+  .js-anim .rv{opacity:1;transform:none;transition:none}
+  .js-anim .bars .fill{transform:none;transition:none}
+  .gauge .needle{transition:none}
+  .simple-more svg,.mood .wx .drop{animation:none}
+}
+.past{display:flex;align-items:center;justify-content:space-between;gap:12px;background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:14px 16px;color:var(--ink);text-decoration:none}.past strong{font-family:var(--serif);font-size:17px}.past span{color:var(--muted);font-size:14px}.past b{color:var(--accent);font-size:20px;line-height:1}.past:focus-visible{outline:3px solid var(--warn);outline-offset:2px}
+</style>
+<style id="archive-css">.arch{background:var(--warn-soft);color:var(--ink);border:1px solid var(--line);border-radius:12px;padding:10px 14px;font-size:14px;line-height:1.6}.arch a{color:var(--accent);font-weight:700}</style>
+</head>
+<body>
+<!-- Icon sprite: line icons drawn for this page, coloured with currentColor. -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-bag" viewBox="0 0 24 24"><path d="M5.5 8h13l-1 12.5h-11z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/><path d="M9.5 12.5h5"/></symbol>
+  <symbol id="i-coins" viewBox="0 0 24 24"><ellipse cx="12" cy="6" rx="7" ry="2.8"/><path d="M5 6v4c0 1.5 3.1 2.8 7 2.8s7-1.3 7-2.8V6"/><path d="M5 10v4c0 1.5 3.1 2.8 7 2.8s7-1.3 7-2.8v-4"/><path d="M5 14v4c0 1.5 3.1 2.8 7 2.8s7-1.3 7-2.8v-4"/></symbol>
+  <symbol id="i-home" viewBox="0 0 24 24"><path d="M3.5 11 12 4l8.5 7"/><path d="M5.5 9.5V20h13V9.5"/><path d="M10 20v-5.5h4V20"/></symbol>
+  <symbol id="i-trend" viewBox="0 0 24 24"><path d="M3.5 3.5v17h17"/><path d="m7 15 4-4.5 3 3 5.5-6"/><path d="M15.5 7.5h4v4"/></symbol>
+  <symbol id="i-bars" viewBox="0 0 24 24"><path d="M6 20v-8"/><path d="M12 20V5"/><path d="M18 20v-11"/><path d="M3.5 20.5h17"/></symbol>
+  <symbol id="i-pct" viewBox="0 0 24 24"><path d="M18.5 5.5l-13 13"/><circle cx="7" cy="7" r="2.3"/><circle cx="17" cy="17" r="2.3"/></symbol>
+  <symbol id="i-drop" viewBox="0 0 24 24"><path d="M12 3.5s6 6.6 6 10.8a6 6 0 0 1-12 0C6 10.1 12 3.5 12 3.5z"/><path d="M9.3 15a2.8 2.8 0 0 0 2.7 2.4"/></symbol>
+  <symbol id="i-city" viewBox="0 0 24 24"><path d="M3 20.5h18"/><path d="M5 20.5V9l5-2.5v14"/><path d="M10 20.5V11h8.5v9.5"/><path d="M13 14h2.5M13 17h2.5M7 11.5h1M7 14.5h1"/></symbol>
+  <symbol id="i-down" viewBox="0 0 24 24"><path d="M12 5v14"/><path d="m6 13 6 6 6-6"/></symbol>
+  <symbol id="i-up" viewBox="0 0 24 24"><path d="M12 19V5"/><path d="m6 11 6-6 6 6"/></symbol>
+  <symbol id="i-chat" viewBox="0 0 24 24"><path d="M4.5 19.5l1.2-3.7A8 8 0 1 1 8.6 18.6z"/><path d="M9 10.5c.3 1.8 2 3.6 4 4"/></symbol>
+</svg>
+
+<div class="wrap">
+  <!-- archive-banner -->
+  <div class="arch">存檔頁｜第 7 期，2026.12.07 出版，數據截至 12/4。數字只反映當時情況。<a href="https://ahwai79.github.io/weekly/">看最新一期 →</a>　<a href="https://ahwai79.github.io/weekly/issues/">往期目錄</a></div>
+  <header class="mast">
+    <div class="avatar"><img src="data:image/jpeg;base64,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" alt="阿維"></div>
+    <div class="mast-text">
+      <div class="brand">阿維每週市場筆記</div>
+      <div class="issue">環球視野 · 基本面為本</div>
+      <div class="issue">第 7 期 · 2026.12.07 · 數據截至 12/4</div>
+    </div>
+  </header>
+
+  <figure class="hero">
+    <canvas id="hero" role="img" aria-label="示意圖：晚上的石級，三級石級代表香港 1 個月拆息：11 月 20 日 2.71%、11 月 27 日 3.13%、12 月 4 日 3.53%；一間代表供樓的小屋一級級跳上去；最高一級旁邊是一級用虛線畫的石級，寫著 12 月 9 日美國議息和問號"></canvas>
+    <figcaption>示意圖｜美國還未加息，香港拆息已經一級級上</figcaption>
+  </figure>
+
+  <section class="simple" aria-labelledby="simple-title">
+    <h2 id="simple-title">一分鐘看懂：本週和你有甚麼關係？</h2>
+    <ul class="simple-list">
+      <li class="rv">
+        <span class="ico c1"><svg class="i"><use href="#i-bag"/></svg></span>
+        <div>
+          <div class="head"><span class="tag">物價</span><span class="chip bad">油價一週 −4.0%</span></div>
+          <p>油價這星期跌約 4%，每桶約 91.6 美元。美國 9 月物價一年升 3.7%，即是去年 100 元的東西，今年要約 103.7 元；10 月因去年政府停擺缺少數據，沒有按年比較，11 月數字 12 月 10 日公佈。香港 10 月物價升 2.2%，溫和得多。</p>
+        </div>
+      </li>
+      <li class="rv">
+        <span class="ico c2"><svg class="i"><use href="#i-coins"/></svg></span>
+        <div>
+          <div class="head"><span class="tag">存錢</span><span class="chip">一年多收約 1,280 元</span></div>
+          <p>大銀行 3 個月定存大多約 2.4%；有銀行存一年有 3.68%（要 10 萬元新資金，只限指定理財客戶），1,000 元起的也有 3.45%。10 萬元存一年，3.68% 比 2.4% 多收約 1,280 元。存之前要看清楚條件。</p>
+        </div>
+      </li>
+      <li class="rv">
+        <span class="ico c3"><svg class="i"><use href="#i-home"/></svg></span>
+        <div>
+          <div class="head"><span class="tag">供樓</span><span class="chip warn">拆息 2.71% → 3.53%</span></div>
+          <p>香港 1 個月拆息兩星期由 2.71% 升到 3.53%，是一年多以來最高。不少 H 按用緊封頂息，供款暫時未變。市場估計美國 12 月 9 日加息 0.25% 的機會約 95%；有分析估計香港銀行會把最優惠利率加 0.125%。如果真的加，500 萬元、供 30 年的按揭，每月要多供約 340 元。</p>
+        </div>
+      </li>
+      <li class="rv">
+        <span class="ico c4"><svg class="i"><use href="#i-trend"/></svg></span>
+        <div>
+          <div class="head"><span class="tag">投資</span><span class="chip bad">港股 10 萬 → 約 9.81 萬</span></div>
+          <p>美股這星期先升約 1.5%，星期五又跌 1.5%，一星期下來幾乎原地不動。港股一星期跌約 1.9%，10 萬元的港股少了約 1,900 元。美國 10 年期債息重上 5% 以上，借錢成本仍然高。</p>
+        </div>
+      </li>
+    </ul>
+    <p class="simple-more">想知道背後的原因？請繼續往下看。<svg class="i"><use href="#i-down"/></svg></p>
+  </section>
+
+  <section class="lead rv">
+    <h1>加息在即，拆息先行。</h1>
+    <p>美國聯儲局 12 月 9 日議息，市場估計加息 0.25% 的機會約 95%，息口已經先行一步：美國 10 年期債息一星期由 4.94% 升至約 5.02%，週中一度升至 5.08%。股市方面，標普 500 指數週一至週四累升約 1.5%，但週五單日跌 1.5%：輝達（Nvidia）表示未能按時提交季度報告，並發現財務報告內部監控有重大缺失，晶片股急跌；同日公佈的 11 月非農就業意外減少 6,000 個職位。全週標普 500 收報 7,297 點，幾乎不變。油價一星期跌約 4%。香港方面，1 個月拆息兩星期由 2.71% 升至 3.53%，創一年多新高；恒生指數一週下跌 1.9%，收報 22,273 點。</p>
+  </section>
+
+  <section class="life" aria-labelledby="life-title">
+    <p class="section-label" id="life-title">先講身邊事</p>
+    <div class="life-grid">
+      <article class="life-card rv">
+        <div class="top"><span class="ico c2"><svg class="i"><use href="#i-coins"/></svg></span><h3>定期存款</h3></div>
+        <ul class="bars" aria-label="港元定存息率與香港通脹比較">
+          <li><span>大銀行 3 個月</span><span class="val">約 2.40%</span><span class="track"><span class="fill lo" style="--w:60%"></span></span></li>
+          <li><span>12 個月最高</span><span class="val">3.68%</span><span class="track"><span class="fill lo" style="--w:92%"></span></span></li>
+          <li><span>香港物價升幅（10 月）</span><span class="val">2.2%</span><span class="track"><span class="fill" style="--w:55%"></span></span></li>
+        </ul>
+        <p class="cap">定存息率截至 11 月 30 日；橫條以 4% 為滿格</p>
+        <p>12 個月定存最高 3.68%（華僑銀行，要 10 萬元新資金，只限指定理財客戶），比上週的 3.60% 再高一點；門檻低的有 3.45%（大象銀行，1,000 元起）。以 10 萬元計，3.68% 比大銀行 3 個月的約 2.40% 一年多收約 1,280 元。香港 10 月物價升 2.2%，定存息率仍跑贏物價。</p>
+      </article>
+      <article class="life-card rv">
+        <div class="top"><span class="ico c3"><svg class="i"><use href="#i-city"/></svg></span><h3>香港樓市</h3></div>
+        <ul class="bars" aria-label="中原城市領先指數：長線走勢">
+          <li><span>2025 年 5 月低位</span><span class="val">135.16</span><span class="track"><span class="fill soft" style="--w:25.27%"></span></span></li>
+          <li><span>今年初</span><span class="val">約 144.1</span><span class="track"><span class="fill soft" style="--w:40.17%"></span></span></li>
+          <li><span>今年高位（8 月中）</span><span class="val">162.16</span><span class="track"><span class="fill soft" style="--w:70.27%"></span></span></li>
+          <li><span>最新（12 月 4 日公佈）</span><span class="val">157.86</span><span class="track"><span class="fill" style="--w:63.1%"></span></span></li>
+        </ul>
+        <p class="cap">中原城市領先指數 CCL；今年初數字由今年累計升幅推算；橫條由 120 起計，180 為滿格</p>
+        <p>長線看，樓價由 2025 年 5 月低位回升約 16.8%，今年累計升約 9.5%。短期看，由 8 月中高位回落約 2.7%；本週回升 0.34%，結束連跌七週，但業界認為調整未完。供樓方面，1 個月 HIBOR 於 12 月 3 日升至 3.53%，比兩星期前的 2.71% 高約 0.82 個百分點。</p>
+      </article>
+    </div>
+  </section>
+
+  <section>
+    <div class="stats-head"><p class="section-label">本週數字：先看環球</p><div class="seg" role="group" aria-label="走勢圖時間"><button type="button" data-span="12" aria-pressed="true">1 年</button><button type="button" data-span="60" aria-pressed="false">5 年</button></div></div>
+    <div class="stats">
+      <div class="stat rv"><span class="ico"><svg class="i"><use href="#i-bars"/></svg></span><div class="k">標普 500 指數</div><div class="v" data-count="7297" data-dec="0">7,297</div><div class="d flat">大致持平（−0.01%）</div><div class="spark" data-series="spx" data-dec="0"></div></div>
+      <div class="stat rv"><span class="ico"><svg class="i"><use href="#i-pct"/></svg></span><div class="k">美國 10 年期債息</div><div class="v" data-count="5.02" data-dec="2" data-prefix="約 " data-suffix="%">約 5.02%</div><div class="d up"><svg class="i" style="width:14px;height:14px"><use href="#i-up"/></svg>+0.08 個百分點</div><div class="spark" data-series="tnx" data-dec="2"></div></div>
+      <div class="stat rv"><span class="ico"><svg class="i"><use href="#i-drop"/></svg></span><div class="k">布蘭特油價</div><div class="v" data-count="91.63" data-dec="2" data-prefix="$">$91.63</div><div class="d down"><svg class="i" style="width:14px;height:14px"><use href="#i-down"/></svg>4.0% 按週</div><div class="spark" data-series="brent" data-dec="2"></div></div>
+      <div class="stat rv"><span class="ico"><svg class="i"><use href="#i-city"/></svg></span><div class="k">恒生指數</div><div class="v" data-count="22273" data-dec="0">22,273</div><div class="d down"><svg class="i" style="width:14px;height:14px"><use href="#i-down"/></svg>1.9% 按週</div><div class="spark" data-series="hsi" data-dec="0"></div></div>
+    </div>
+    <p class="spark-note">走勢線以每月月底收市價繪畫，最後一點為 12 月 4 日收市；右下角為期內升跌，債息以百分點計。油價走勢以布蘭特現貨月底價繪畫（美國能源資訊署），最後一點為期貨收市價。過往表現並不代表將來表現。</p>
+  </section>
+
+  <section class="thermo" aria-labelledby="thermo-title">
+    <div class="thermo-head">
+      <h2 id="thermo-title">基本面溫度計</h2>
+      <p>長線投資看三件事：經濟、企業、估值。經濟分美國、中國、香港；估值分美股、港股。</p>
+      <div class="legend" aria-hidden="true"><span><i style="background:var(--ok)"></i>穩健</span><span><i style="background:var(--warn)"></i>留意</span><span><i style="background:var(--bad)"></i>警示</span></div>
+    </div>
+    <div class="row">
+      <div class="gauge" style="--a:20deg"><svg viewBox="0 0 120 66" aria-hidden="true"></svg><span class="name">美國經濟</span><span class="pill warn">留意</span></div>
+      <p>生意仍然好：11 月製造業採購經理指數 <span class="num">55.4</span>、服務業 <span class="num">55.8</span>（2 月以來最高），第三季經濟增長 <span class="num">4.3%</span>（按年率計）。但就業轉弱：11 月非農職位減少 <span class="num">6,000</span> 個（市場預期增加 <span class="num">8.6</span> 萬），9、10 月合共向下修訂 <span class="num">7.8</span> 萬；失業率降至 <span class="num">4.0%</span>，主要因為找工作的人減少。物價方面，10 月個人消費開支物價一年升 <span class="num">3.8%</span>，加息壓力仍在，所以要留意。</p>
+    </div>
+    <div class="row">
+      <div class="gauge" style="--a:22deg"><svg viewBox="0 0 120 66" aria-hidden="true"></svg><span class="name">中國經濟</span><span class="pill warn">留意</span></div>
+      <p>11 月製造業採購經理指數 <span class="num">49.4</span>，比 10 月的 <span class="num">49.3</span> 略升，但仍低於 <span class="num">50</span>；非製造業 <span class="num">49.7</span>，綜合指數剛好 <span class="num">50.0</span>，即整體活動大致持平。第三季經濟按年增長 <span class="num">4.5%</span>，首 10 個月工業企業利潤增長 <span class="num">16.0%</span>；但內需仍弱，新訂單仍在 <span class="num">50</span> 以下。11 月物價數字 12 月 9 日公佈。</p>
+    </div>
+    <div class="row">
+      <div class="gauge" style="--a:-48deg"><svg viewBox="0 0 120 66" aria-hidden="true"></svg><span class="name">香港經濟</span><span class="pill ok">穩健</span></div>
+      <p>第三季經濟按年增長 <span class="num">5.2%</span>，政府預測全年增長 <span class="num">4.8%</span>；8 至 10 月失業率 <span class="num">3.8%</span>；10 月通脹 <span class="num">2.2%</span>，仍屬溫和。要留意 1 個月拆息兩星期由 <span class="num">2.71%</span> 升至 <span class="num">3.53%</span>，是一年多最高，借貸成本回升；樓價連跌七週後本週回升 <span class="num">0.34%</span>。</p>
+    </div>
+    <div class="row">
+      <div class="gauge" style="--a:-62deg"><svg viewBox="0 0 120 66" aria-hidden="true"></svg><span class="name">美國企業</span><span class="pill ok">穩健</span></div>
+      <p>標普 500 公司第三季盈利按年增長 <span class="num">32.9%</span>，<span class="num">84%</span> 公司盈利好過預期（FactSet，11 月 20 日，<span class="num">93%</span> 公司已公佈）。分析員預計第四季盈利增長 <span class="num">28.9%</span>，2027 年全年再增長 <span class="num">16.4%</span>。輝達的報告延誤屬個別公司事件，整體盈利數字未見轉差。</p>
+    </div>
+    <div class="row">
+      <div class="gauge" style="--a:10deg"><svg viewBox="0 0 120 66" aria-hidden="true"></svg><span class="name">標普估值</span><span class="pill warn">留意</span></div>
+      <p>以未來 12 個月盈利計，市盈率約 <span class="num">18.1</span> 倍（以 11 月 20 日的 <span class="num">17.1</span> 倍按指數推算），低於 5 年平均 <span class="num">19.8</span> 倍。以過去 12 個月盈利計，12 月 4 日約 <span class="num">24.7</span> 倍（chartrow），比 20 年平均約 <span class="num">16.9</span> 倍仍高約四成。另一個角度：18.1 倍即盈利回報約 <span class="num">5.5%</span>，只比 10 年期債息 <span class="num">5.02%</span> 高約 <span class="num">0.5</span> 個百分點，股票相對債券的優勢不大，所以仍是留意。</p>
+    </div>
+    <div class="row">
+      <div class="gauge" style="--a:-42deg"><svg viewBox="0 0 120 66" aria-hidden="true"></svg><span class="name">恒指估值</span><span class="pill ok">穩健</span></div>
+      <p>恒指市盈率 <span class="num">10.8</span> 倍（12 月 1 日），和長期平均 <span class="num">10.71</span> 倍差不多，仍在過去十年的正常範圍內，亦遠低於美股的約 <span class="num">24.7</span> 倍，所以評為穩健。</p>
+    </div>
+  </section>
+
+  <section class="mood rv">
+    <svg class="wx" viewBox="0 0 56 56" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="20" cy="20" r="7"/>
+      <path d="M20 6v3M8.5 10.5l2 2M6 22h3M31.5 10.5l-2 2"/>
+      <path d="M18 44h22a8 8 0 0 0 0-16 11 11 0 0 0-20-1A8.5 8.5 0 0 0 18 44z" style="fill:var(--warn-soft)"/>
+    </svg>
+    <div>
+      <h3>市場情緒（補充）</h3>
+      <p>「恐慌指數」VIX 量度市場預期未來一個月股市上落有幾大。它週五收約 21.9，比上週的 23.8 回落約 8%，但仍略高過平時約 20 以下的水平，代表短期上落仍可能較大。指數週四一度回落至約 18.5，週五晶片股急跌後單日升約 19%：半導體基金一天跌約 6%，Arm 跌約 10%、AMD 跌約 8%；另有報道指 OpenAI 銷售未達內部目標，市場再擔心人工智能投資的回報。香港方面，恒生科技指數一週跌 4.6%，不過人工智能公司 MiniMax 推出新模型後，週五逆市升約 17%。</p>
+    </div>
+  </section>
+
+  <section class="view rv">
+    <h3>長線投資者的角度</h3>
+    <p>這星期最值得留意的不是股價，而是息口。美國還未加息，香港 1 個月拆息已經兩星期升了約 0.82 個百分點，美國 10 年期債息亦重上 5%。息口高，影響的是每個人的現金流：供樓、借貸成本較高，但定存和債券的回報亦較好。股票方面，長線仍要看企業盈利：標普 500 公司第三季盈利增長約 32.9%，分析員預計明年再增長約 16.4%；但當債息約 5%、股票的盈利回報約 5.5% 時，股票相對債券的優勢收窄。與其猜下星期升定跌，不如先檢查自己的按揭、存款到期日和投資組合中股票與債券的比例。</p>
+    <p class="section-label" style="margin-bottom:8px">下週留意</p>
+    <ul class="watch">
+      <li><span class="cal"><span class="m">12 月</span><span class="dd">9</span></span><span>中國公佈 11 月消費物價和工廠出廠價格，看內需和物價有沒有改善。</span></li>
+      <li><span class="cal"><span class="m">12 月</span><span class="dd">10</span></span><span>美國聯儲局公佈議息結果（香港時間凌晨 3:00），路透社調查的 93 位經濟師全部預期加息 0.25% 至 4.00–4.25%；之後再看香港銀行會否跟隨調整最優惠利率。</span></li>
+      <li><span class="cal"><span class="m">12 月</span><span class="dd">10</span></span><span>美國公佈 11 月消費物價指數，市場預期按年升約 3.7%，是加息後第一份通脹數字。</span></li>
+    </ul>
+  </section>
+
+  <section class="cta rv">
+    <div class="cta-top">
+      <div>
+        <h3>想了解這些變化和你的財務規劃有甚麼關係？</h3>
+        <p>歡迎直接 WhatsApp 我，約 15 分鐘傾一傾。</p>
+      </div>
+      <div class="cta-photo"><img src="data:image/jpeg;base64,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" alt="阿維"></div>
+    </div>
+    <div class="cta-actions">
+      <a class="btn wa" id="wa-btn" href="#" target="_blank" rel="noopener"><svg class="i"><use href="#i-chat"/></svg>WhatsApp 我</a>
+      <span class="phone" id="wa-num"></span>
+      <button class="copy" id="copy-btn" type="button">複製號碼</button>
+    </div>
+    <div class="cta-actions">
+      <a class="btn ghost" href="https://www.instagram.com/ahwai.hk/" target="_blank" rel="noopener">Instagram @ahwai.hk</a>
+    </div>
+  </section>
+
+  <!-- past-link -->
+  <a class="past" href="https://ahwai79.github.io/weekly/issues/"><div><strong>往期筆記</strong><br><span>之前每一期都可以重溫</span></div><b aria-hidden="true">→</b></a>
+
+  <footer class="fine">
+    <div><strong>阿維</strong>｜財富管理顧問　WhatsApp +852 6689 0491　IG <a href="https://www.instagram.com/ahwai.hk/" target="_blank" rel="noopener">@ahwai.hk</a></div>
+    <div><strong>【免責聲明】</strong>任何內容只作參考，並不構成任何投資建議。此網站只作知識及學術分享，絕對不會含應否買入或賣出某股票、何時出貨入貨、或按某些情況出貨入貨。於任何情況下，本人絕對不會提供任何投資建議或邀約或任何服務。</div>
+    <div>
+      資料來源：
+      <ol class="src">
+        <li>指數收市：<a href="https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-friday-1242026-nid04122026/" target="_blank" rel="noopener">美聯社（標普 500 收市及一週表現，12/4）</a>、<a href="https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-wednesday-1222026-nid02122026/" target="_blank" rel="noopener">美聯社（12/2 收市）</a>、<a href="https://www.thestar.com.my/news/world/2026/12/05/us-stocks-close-lower" target="_blank" rel="noopener">The Star（標普 500 核對）</a>、<a href="https://www.cs.com.cn/gppd/ggzx/2026/12/04/detail_2026120410056727.html" target="_blank" rel="noopener">中證網（恒指，12/4）</a>、<a href="https://news.tvb.com/tc/1210064-%E6%B8%AF%E8%82%A1%E6%94%B6%E5%B8%82%E5%A0%B122272%E9%BB%9E%E8%B7%8C264%E9%BB%9E" target="_blank" rel="noopener">TVB 新聞（恒指核對）</a>、<a href="https://www.stheadline.com/stock-market/3644150/" target="_blank" rel="noopener">星島（恒指一週、恒生科技）</a></li>
+        <li>債息、油價及情緒：<a href="https://www.mortgagenewsdaily.com/treasury/10yr" target="_blank" rel="noopener">Mortgage News Daily（10 年期債息 5.015%，12/4）</a>、<a href="https://journalarta.com/en/2026/12/05/nasdaq-composite-falls-2-37-as-chip-stocks-slide-at-friday-close/" target="_blank" rel="noopener">Journal Arta（10 年期債息、VIX、晶片股，12/4）</a>、<a href="https://globicus.com/daily-markets-2026-12-04/" target="_blank" rel="noopener">Globicus（債息一週變化核對）</a>、<a href="https://fred.stlouisfed.org/series/DGS10" target="_blank" rel="noopener">FRED（10 年期債息 12/3）</a>、<a href="https://www.thestar.com.my/news/world/2026/12/05/crude-futures-settle-lower" target="_blank" rel="noopener">The Star（布蘭特結算，12/4）</a>、<a href="https://www.newsquawk.com/headlines/crude-wrap-wti-f7-settles-usd-121-lower-at-8315bbl" target="_blank" rel="noopener">Newsquawk（布蘭特結算核對）</a>、<a href="https://fred.stlouisfed.org/series/VIXCLS" target="_blank" rel="noopener">FRED（VIX）</a>、<a href="https://stockanalysis.com/news/nvidia-delays-10-q-material-weaknesses" target="_blank" rel="noopener">StockAnalysis（輝達延遲提交季度報告）</a>、<a href="https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-end-lower-amid-nvidia-weakness-while-quantum-security-risks-weigh-on-bitcoin-nvda-tsla-ibm-ant-in-focus/cN5IOXGR9sN" target="_blank" rel="noopener">Stocktwits（半導體基金、OpenAI 報道）</a></li>
+        <li>企業盈利及估值：<a href="https://advantage.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_112026A.pdf" target="_blank" rel="noopener">FactSet Earnings Insight（11/20）</a>、<a href="https://chartrow.com/sp500/pe-ratio" target="_blank" rel="noopener">chartrow（過去 12 個月市盈率，12/4）</a>、<a href="https://worldperatio.com/sp-500-sectors/" target="_blank" rel="noopener">WorldPERatio（20 年平均，11/27）</a>、<a href="https://www.gurufocus.com/economic_indicators/5732/pe-ratio-ttm-for-the-hang-seng-index" target="_blank" rel="noopener">GuruFocus（恒指市盈率，12/1，阿維截圖 12/7）</a></li>
+        <li>美國經濟及聯儲局：<a href="https://stockanalysis.com/news/us-jobs-report-november-2026/" target="_blank" rel="noopener">StockAnalysis（11 月就業報告）</a>、<a href="https://marylandmatters.org/2026/12/04/repub/jobs-shed-nationwide-last-month-government-report-shows/" target="_blank" rel="noopener">Maryland Matters（就業報告核對）</a>、<a href="https://investinglive.com/news/us-ism-manufacturing-pmi-for-november-55-4-versus-55-0-expected/" target="_blank" rel="noopener">ISM 製造業（11 月）</a>、<a href="https://pro.thestreet.com/market-commentary/ism-services-pmi-rises-to-highest-since-february-as-new-orders-jump" target="_blank" rel="noopener">ISM 服務業（11 月）</a>、<a href="https://stockanalysis.com/news/us-cpi-rises-october-2026/" target="_blank" rel="noopener">StockAnalysis（10 月 CPI）</a>、<a href="https://www.realestatenews.com/2026/12/04/fed-rate-hike-still-in-play-despite-disappointing-jobs-data" target="_blank" rel="noopener">Real Estate News（CME FedWatch，12/4）</a>、<a href="https://www.morningstar.com/economy/novembers-weak-jobs-report-seen-slowing-2027-rate-hikes" target="_blank" rel="noopener">Morningstar（加息預期）</a></li>
+        <li>中國及香港：<a href="https://xinhuanet.com/fortune/20261130/f80eb68d23444497ba9dc3eb2fd186ed/c.html" target="_blank" rel="noopener">新華網（11 月 PMI）</a>、<a href="https://www.news.cn/fortune/20261127/bbfacfb59c844ad091908f7c8a963619/c.html" target="_blank" rel="noopener">新華網（工業企業利潤，11/27）</a>、<a href="https://www.hk01.com/財經快訊/60410541/" target="_blank" rel="noopener">香港01（香港第三季 GDP 修訂）</a>、<a href="https://www.dotdotnews.com/a/202611/20/AP6b000c6ce4b091a65a302cf3.html" target="_blank" rel="noopener">點新聞（香港 10 月 CPI）</a>、<a href="https://www.info.gov.hk/gia/general/202611/17/P2026111700273.htm" target="_blank" rel="noopener">政府新聞公報（失業率）</a></li>
+        <li>定存、樓市、息口：<a href="https://www.10life.com/zh-HK/blog/hkd-fixed-deposit-rates-comparison" target="_blank" rel="noopener">10Life（港元定存，11/30）</a>、<a href="https://www.stashaway.hk/zh-HK/r/best-hkd-time-deposit-interest-rates-and-offers" target="_blank" rel="noopener">StashAway（大銀行定存，11/30）</a>、<a href="https://www.881903.com/news/finance/2662767/" target="_blank" rel="noopener">商業電台（中原城市領先指數，12/4）</a>、<a href="https://finance.mingpao.com/fin/instantp/20261204/1796372147091/" target="_blank" rel="noopener">明報（CCL 結束七週跌勢）</a>、<a href="https://hk.investing.com/news/stock-market-news/article-1788022" target="_blank" rel="noopener">智通財經（HIBOR，12/3）</a>、<a href="https://news.rthk.hk/rthk/ch/component/k2/1879898-20261201.htm" target="_blank" rel="noopener">香港電台（HIBOR 一年多新高，12/1）</a>、<a href="https://finance.mingpao.com/fin/daily/20261206/1796493592598/" target="_blank" rel="noopener">明報（港銀料加最優惠利率 1/8 厘，12/6）</a></li>
+        <li>下週日程：<a href="https://www.newsquawk.com/headlines/week-in-focus-december-7-11th-2026---highlights-include-fomc-us-cpi-rba-rbnz-snb-boc-and-uk-gdp" target="_blank" rel="noopener">Newsquawk（12/7–11 重點日程）</a>、<a href="https://www.federalreserve.gov/newsevents/2026-december.htm" target="_blank" rel="noopener">聯儲局 12 月日程</a></li>
+      </ol>
+    </div>
+  </footer>
+</div>
+
+
+<script type="application/json" id="series">{"spx":{"end":"12月4日","start":"2021-12","v":[4766.18,4515.55,4373.94,4530.41,4131.93,4132.15,3785.38,4130.29,3955.0,3585.62,3871.98,4080.11,3839.5,4076.6,3970.15,4109.31,4169.48,4179.83,4450.38,4588.96,4507.66,4288.05,4193.8,4567.8,4769.83,4845.65,5096.27,5254.35,5035.69,5277.51,5460.48,5522.3,5648.4,5762.48,5705.45,6032.38,5881.63,6040.53,5954.5,5611.85,5569.06,5911.69,6204.95,6339.39,6460.26,6688.46,6840.2,6849.09,6845.5,6939.03,6878.88,6528.52,7209.01,7580.06,7499.36,7489.72,7686.14,7651.54,7580.08,7344.73,7297.07]},"tnx":{"end":"12月4日","start":"2021-12","unit":"pp","suf":"%","v":[1.52,1.79,1.83,2.32,2.89,2.85,2.98,2.67,3.15,3.83,4.1,3.68,3.88,3.52,3.92,3.48,3.44,3.64,3.81,3.97,4.09,4.59,4.88,4.37,3.88,3.99,4.25,4.2,4.69,4.51,4.36,4.09,3.91,3.81,4.28,4.18,4.58,4.58,4.24,4.23,4.17,4.41,4.24,4.37,4.23,4.16,4.11,4.02,4.18,4.26,3.97,4.3,4.4,4.45,4.44,4.75,4.75,5.29,4.94,4.93,5.02]},"brent":{"end":"12月4日","start":"2021-12","pre":"$","v":[77.24,92.35,103.08,107.29,108.36,125.53,119.78,111.51,96.55,88.9,93.3,85.61,82.82,83.42,83.21,79.19,81.32,71.98,74.51,85.22,87.29,95.86,86.82,81.72,77.69,82.98,84.57,86.17,88.23,79.41,87.26,81.39,80.2,72.35,73.25,74.16,74.58,77.11,74.76,77.23,63.37,64.32,68.15,73.43,67.83,68.52,65.44,64.07,61.35,72.25,71.32,126.69,124.24,92.88,70.46,96.95,89.75,115.91,120.15,99.13,91.63]},"hsi":{"end":"12月4日","start":"2021-12","v":[23397.67,23802.26,22713.02,21996.85,21089.39,21415.2,21859.79,20156.51,19954.39,17222.83,14687.02,18597.23,19781.41,21842.33,19785.94,20400.11,19894.57,18234.27,18916.43,20078.94,18382.06,17809.66,17112.48,17042.88,17047.39,15485.07,16511.44,16541.42,17763.03,18079.61,17718.61,17344.6,17989.07,21133.68,20317.33,19423.61,20059.95,20225.11,22941.32,23119.58,22119.41,23289.77,24072.28,24773.33,25077.62,26855.56,25906.65,25858.89,25630.54,27387.11,26630.54,24788.14,25776.53,25182.39,22881.02,25884.43,25566.99,24613.27,23294.42,22902.43,22272.52]}}</script>
+<script>
+// 聯絡資料：國家碼＋號碼，只用數字
+const WA_NUMBER = "85266890491";
+const WA_TEXT = "你好阿維，我看了你的每週市場筆記，想約你傾一傾。";
+const btn = document.getElementById("wa-btn");
+const num = document.getElementById("wa-num");
+const copyBtn = document.getElementById("copy-btn");
+btn.href = "https://wa.me/" + WA_NUMBER + "?text=" + encodeURIComponent(WA_TEXT);
+num.textContent = "+" + WA_NUMBER.slice(0,3) + " " + WA_NUMBER.slice(3,7) + " " + WA_NUMBER.slice(7);
+copyBtn.addEventListener("click", function () {
+  const text = num.textContent;
+  const done = function () { copyBtn.textContent = "已複製"; setTimeout(function(){ copyBtn.textContent = "複製號碼"; }, 1800); };
+  const select = function () { const r = document.createRange(); r.selectNodeContents(num); const s = window.getSelection(); s.removeAllRanges(); s.addRange(r); };
+  if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text).then(done).catch(select); else select();
+});
+
+const reduceMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+// Gauges: three-band half dial (穩健 / 留意 / 警示); the needle angle comes from each gauge's --a (-90deg = far left, 90deg = far right).
+(function buildGauges(){
+  const ns = "http://www.w3.org/2000/svg";
+  const css = getComputedStyle(document.documentElement);
+  const cols = ["--ok","--warn","--bad"];
+  const P = function(deg){ const r = deg*Math.PI/180; return [60 + 46*Math.cos(r), 60 - 46*Math.sin(r)]; };
+  document.querySelectorAll(".gauge svg").forEach(function(svg){
+    [[180,121],[119,61],[59,0]].forEach(function(s,i){
+      const a = P(s[0]), b = P(s[1]);
+      const p = document.createElementNS(ns,"path");
+      p.setAttribute("d","M"+a[0].toFixed(2)+" "+a[1].toFixed(2)+" A46 46 0 0 1 "+b[0].toFixed(2)+" "+b[1].toFixed(2));
+      p.setAttribute("class","seg"); p.style.stroke = "var("+cols[i]+")";
+      svg.appendChild(p);
+    });
+    const g = document.createElementNS(ns,"g"); g.setAttribute("class","needle");
+    g.innerHTML = '<path d="M60 60 L57 58 L60 22 L63 58 Z" fill="var(--ink)"/>';
+    svg.appendChild(g);
+    const hub = document.createElementNS(ns,"circle");
+    hub.setAttribute("cx","60"); hub.setAttribute("cy","60"); hub.setAttribute("r","5"); hub.setAttribute("fill","var(--ink)");
+    svg.appendChild(hub);
+  });
+})();
+
+// Count-up for headline numbers; the final value is already in the HTML, so nothing breaks without script.
+function countUp(el){
+  const end = parseFloat(el.dataset.count), dec = +(el.dataset.dec || 0);
+  const pre = el.dataset.prefix || "", suf = el.dataset.suffix || "";
+  const fmt = function(v){ return pre + v.toLocaleString("en-US",{minimumFractionDigits:dec,maximumFractionDigits:dec}) + suf; };
+  const start = end * 0.85, t0 = performance.now(), dur = 1100;
+  (function step(now){
+    const k = Math.min(1,(now - t0)/dur), e = 1 - Math.pow(1-k,3);
+    el.textContent = fmt(start + (end-start)*e);
+    if (k < 1) requestAnimationFrame(step); else el.textContent = fmt(end);
+  })(t0);
+}
+
+// Scroll reveal: arm only when the browser supports it and motion is welcome.
+(function reveal(){
+  const gauges = document.querySelectorAll(".gauge");
+  if (reduceMotion || !("IntersectionObserver" in window)) { gauges.forEach(function(g){ g.classList.add("in"); }); return; }
+  document.documentElement.classList.add("js-anim");
+  const io = new IntersectionObserver(function(entries){
+    entries.forEach(function(en){
+      if (!en.isIntersecting) return;
+      const el = en.target;
+      el.classList.add("in");
+      el.querySelectorAll("[data-count]").forEach(countUp);
+      io.unobserve(el);
+    });
+  }, {threshold:0.15, rootMargin:"0px 0px -5% 0px"});
+  document.querySelectorAll(".rv, .gauge").forEach(function(el){ io.observe(el); });
+  // Safety net: anything still hidden after 4s is shown, e.g. in print or screenshot tools.
+  setTimeout(function(){ document.querySelectorAll(".rv, .gauge").forEach(function(el){ el.classList.add("in"); }); }, 4000);
+})();
+
+// Trend sparklines: monthly month-end closes, last point = this week's close. One toggle switches every card between 1 年 and 5 年.
+(function sparks(){
+  const src = document.getElementById("series"); if (!src) return;
+  const DATA = JSON.parse(src.textContent), NS = "http://www.w3.org/2000/svg";
+  const W = 300, H = 64, PAD = 4;
+  function label(key, idx){
+    const d = DATA[key]; if (idx === d.v.length - 1) return d.end;
+    const y0 = +d.start.slice(0,4), m0 = +d.start.slice(5) - 1, t = m0 + idx;
+    return (y0 + Math.floor(t/12)) + "年" + (t%12 + 1) + "月";
+  }
+  function fmt(v, dec){ return v.toLocaleString("en-US",{minimumFractionDigits:dec,maximumFractionDigits:dec}); }
+  function draw(box, span, animate){
+    const key = box.dataset.series, dec = +(box.dataset.dec||0), all = DATA[key].v;
+    const off = Math.max(0, all.length - 1 - span), v = all.slice(off);
+    const lo = Math.min.apply(null, v), hi = Math.max.apply(null, v), r = (hi - lo) || 1;
+    const X = function(i){ return i / (v.length - 1) * W; }, Y = function(x){ return PAD + (1 - (x - lo) / r) * (H - PAD*2); };
+    let d = ""; v.forEach(function(x,i){ d += (i ? "L" : "M") + X(i).toFixed(1) + " " + Y(x).toFixed(1); });
+    const pp = DATA[key].unit === "pp", pre = DATA[key].pre || "", suf = DATA[key].suf || "";
+    const chg = pp ? (v[v.length-1] - v[0]) : (v[v.length-1] / v[0] - 1) * 100, sign = chg >= 0 ? "+" : "−";
+    const chgTxt = sign + Math.abs(chg).toFixed(pp ? 2 : 1) + (pp ? " 百分點" : "%");
+    const per = span === 12 ? "1 年" : "5 年";
+    box.innerHTML = '<svg viewBox="0 0 ' + W + ' ' + H + '" preserveAspectRatio="none" role="img" aria-label="' + per + '走勢，期內' + (chg>=0?"升":"跌") + chgTxt.slice(1) + '">' +
+      '<path class="ar" d="' + d + 'L' + W + ' ' + H + 'L0 ' + H + 'Z"/>' +
+      '<line class="base" x1="0" x2="' + W + '" y1="' + Y(v[0]).toFixed(1) + '" y2="' + Y(v[0]).toFixed(1) + '"/>' +
+      '<path class="ln" pathLength="100" d="' + d + '"/><line class="cur" y1="0" y2="' + H + '"/></svg>' +
+      '<span class="dot"></span><div class="meta"><span class="lab">' + label(key, off) + '起</span><span class="rt"><b>' + chgTxt + '</b></span></div>';
+    const svg = box.querySelector("svg"), dot = box.querySelector(".dot"), cur = box.querySelector(".cur"), lab = box.querySelector(".lab"), rt = box.querySelector(".rt"), rtHTML = rt.innerHTML;
+    function place(i){ dot.style.left = (X(i)/W*100) + "%"; dot.style.top = (Y(v[i]) / H * svg.getBoundingClientRect().height) + "px"; }
+    place(v.length - 1);
+    const ln = box.querySelector(".ln");
+    if (animate && !reduceMotion) {
+      const L = 100;
+      ln.style.strokeDasharray = L; ln.style.strokeDashoffset = L; ln.getBoundingClientRect();
+      ln.style.transition = "stroke-dashoffset 1.2s cubic-bezier(.2,.8,.2,1)"; ln.style.strokeDashoffset = 0;
+      dot.style.opacity = 0; setTimeout(function(){ dot.style.transition = "opacity .3s"; dot.style.opacity = 1; }, 1000);
+    }
+    function pick(e){
+      const rc = svg.getBoundingClientRect(), i = Math.max(0, Math.min(v.length-1, Math.round((e.clientX - rc.left) / rc.width * (v.length-1))));
+      box.classList.add("hover"); cur.setAttribute("x1", X(i)); cur.setAttribute("x2", X(i)); place(i);
+      lab.textContent = label(key, off + i); rt.innerHTML = "<b>" + pre + fmt(v[i], dec) + suf + "</b>";
+    }
+    function reset(){ box.classList.remove("hover"); place(v.length - 1); lab.textContent = label(key, off) + "起"; rt.innerHTML = rtHTML; }
+    svg.addEventListener("pointermove", pick); svg.addEventListener("pointerdown", pick);
+    svg.addEventListener("pointerleave", reset); svg.addEventListener("pointercancel", reset);
+  }
+  const boxes = document.querySelectorAll(".spark[data-series]");
+  let span = 12;
+  boxes.forEach(function(b){ draw(b, span, false); });
+  if (!reduceMotion && "IntersectionObserver" in window) {
+    const io = new IntersectionObserver(function(es){ es.forEach(function(en){ if (en.isIntersecting) { draw(en.target, span, true); io.unobserve(en.target); } }); }, {threshold:0.4});
+    boxes.forEach(function(b){ io.observe(b); });
+  }
+  document.querySelectorAll(".seg button").forEach(function(btn){
+    btn.addEventListener("click", function(){
+      span = +btn.dataset.span;
+      document.querySelectorAll(".seg button").forEach(function(o){ o.setAttribute("aria-pressed", o === btn ? "true" : "false"); });
+      boxes.forEach(function(b){ draw(b, span, true); });
+    });
+  });
+  window.addEventListener("resize", function(){ boxes.forEach(function(b){ draw(b, span, false); }); });
+})();
+
+// Hero illustration (第 7 期): "加息在即，拆息先行".
+// A hillside of stone steps at night (Hong Kong style). Three solid steps are the 1-month HIBOR on three Fridays
+// (2.71% → 3.13% → 3.53%); a small coral house (供樓) hops up them once. The next step is only a dashed outline:
+// 12 月 9 日 美國議息 ？. Everything draws once; afterwards only the street lamp's glow breathes gently.
+(function hero(){
+  const cv = document.getElementById("hero");
+  if (!cv) return;
+  let w, h, visible = true, raf = null, t0 = null;
+  const FONT = "'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif";
+  function build(){
+    const dpr = Math.min(window.devicePixelRatio || 1, 2);
+    w = cv.clientWidth || 600; h = Math.round(w * 9 / 16);
+    cv.width = Math.round(w * dpr); cv.height = Math.round(h * dpr);
+    cv.getContext("2d").setTransform(dpr,0,0,dpr,0,0);
+  }
+  // o: {ts (text scale), still, FONT}
+  function scene(g, w, h, p, time, o){
+    o = o || {};
+    const ts = o.ts || 1, FONT = o.FONT;
+    const clamp = function(x){ return Math.max(0, Math.min(1, x)); };
+    const ease = function(x){ x = clamp(x); return 1 - Math.pow(1-x, 3); };
+    const SAND = "#E9E0D3", MINT = "#D4E0D9", CORAL = "#E2674F";
+
+    // sky
+    const sky = g.createLinearGradient(0, 0, 0, h);
+    sky.addColorStop(0, "#032F37"); sky.addColorStop(1, "#05414C");
+    g.fillStyle = sky; g.fillRect(0, 0, w, h);
+    // stars (fixed pattern)
+    g.fillStyle = "rgba(233,224,211,0.55)";
+    [[0.08,0.10],[0.22,0.06],[0.35,0.15],[0.47,0.07],[0.58,0.13],[0.70,0.05],[0.12,0.25],[0.52,0.24],[0.30,0.31]].forEach(function(s){
+      g.beginPath(); g.arc(w*s[0], h*s[1], Math.max(0.8, w*0.0018), 0, Math.PI*2); g.fill();
+    });
+    // distant buildings
+    g.fillStyle = "#04363F";
+    [[0.00,0.52,0.07],[0.07,0.44,0.05],[0.12,0.58,0.06],[0.40,0.40,0.05],[0.45,0.50,0.06],[0.52,0.36,0.04],[0.60,0.47,0.06],[0.80,0.42,0.06],[0.87,0.55,0.05]].forEach(function(b){
+      g.fillRect(w*b[0], h*b[1], w*b[2], h - h*b[1]);
+    });
+    g.fillStyle = "rgba(233,224,211,0.16)";
+    [[0.02,0.58],[0.09,0.50],[0.09,0.56],[0.42,0.46],[0.47,0.56],[0.53,0.42],[0.62,0.53],[0.82,0.48],[0.82,0.56]].forEach(function(q){
+      g.fillRect(w*q[0], h*q[1], w*0.012, h*0.018);
+    });
+
+    // title, top left
+    g.textAlign = "left"; g.textBaseline = "alphabetic";
+    g.fillStyle = SAND; g.font = "700 " + Math.max(12, w*0.032*ts) + "px " + FONT;
+    g.fillText("香港 1 個月拆息", w*0.05, h*0.12);
+    g.fillStyle = "rgba(212,224,217,0.8)"; g.font = "500 " + Math.max(9, w*0.018*ts) + "px " + FONT;
+    g.fillText("逢星期五數值", w*0.05, h*0.12 + Math.max(14, w*0.032*ts));
+
+    // steps
+    const floor = h*0.94, sw = w*0.19, x0 = w*0.04;
+    const tops = [h*0.76, h*0.60, h*0.44], dashTop = h*0.28;
+    const labels = [["2.71%","11 月 20 日"],["3.13%","11 月 27 日"],["3.53%","12 月 4 日"]];
+    const lip = h*0.022;
+    for (let i = 0; i < 3; i++){
+      const a = ease((p - i*0.12)/0.25); if (a <= 0) continue;
+      const x = x0 + i*sw, top = tops[i] + (floor - tops[i])*(1 - a);
+      // front face
+      g.fillStyle = i === 2 ? "#D8CCB9" : "#CFC2AD"; g.fillRect(x, top, sw, floor - top);
+      // stone joints
+      g.strokeStyle = "rgba(90,74,52,0.22)"; g.lineWidth = Math.max(1, w*0.0015);
+      for (let yy = top + h*0.08; yy < floor; yy += h*0.08){ g.beginPath(); g.moveTo(x, yy); g.lineTo(x + sw, yy); g.stroke(); }
+      // top lip
+      g.fillStyle = SAND; g.fillRect(x - w*0.004, top - lip, sw + w*0.008, lip);
+      // labels on the face
+      if (a > 0.6){
+        g.globalAlpha = (a - 0.6)/0.4;
+        g.textAlign = "center"; g.textBaseline = "top";
+        g.fillStyle = i === 2 ? "#A63A32" : "#05414C";
+        g.font = "800 " + Math.max(14, w*0.040*ts) + "px " + FONT;
+        g.fillText(labels[i][0], x + sw/2, top + h*0.018);
+        g.fillStyle = "#4A5A57"; g.font = "600 " + Math.max(8.5, w*0.017*ts) + "px " + FONT;
+        g.fillText(labels[i][1], x + sw/2, top + h*0.018 + Math.max(16, w*0.046*ts));
+        g.globalAlpha = 1;
+      }
+    }
+    // ground strip
+    g.fillStyle = "#03292F"; g.fillRect(0, floor, w, h - floor);
+
+    // dashed next step: 12 月 9 日 美國議息 ？
+    const dp = ease((p - 0.62)/0.25);
+    if (dp > 0){
+      const x = x0 + 3*sw;
+      g.globalAlpha = dp;
+      g.save(); g.setLineDash([w*0.010, w*0.008]); g.strokeStyle = SAND; g.lineWidth = Math.max(1.5, w*0.003);
+      g.beginPath(); g.moveTo(x, tops[2]); g.lineTo(x, dashTop); g.lineTo(x + sw, dashTop); g.lineTo(x + sw, floor); g.stroke(); g.restore();
+      g.textAlign = "center"; g.textBaseline = "middle";
+      g.fillStyle = CORAL; g.font = "800 " + Math.max(22, w*0.075*ts) + "px " + FONT;
+      g.fillText("？", x + sw/2, (dashTop + tops[2])/2 + h*0.02);
+      const lf = Math.max(10, w*0.022*ts);
+      g.fillStyle = SAND; g.font = "700 " + lf + "px " + FONT;
+      g.textBaseline = "bottom";
+      g.fillText("12 月 9 日", x + sw/2, dashTop - lf*0.6 - lf*1.3);
+      g.fillText("美國議息", x + sw/2, dashTop - lf*0.6);
+      g.globalAlpha = 1;
+    }
+
+    // house (供樓) hopping up the steps
+    const hp = clamp((p - 0.30)/0.45);
+    const cx = function(i){ return x0 + i*sw + sw*0.5; };
+    let k = Math.min(2, Math.floor(hp*3)), f = hp*3 - k; if (hp >= 1){ k = 2; f = 1; }
+    let hx, hy;
+    if (hp <= 0){ hx = cx(0); hy = tops[0] - lip; }
+    else {
+      // hop from step (k-1 or 0) to step k
+      const s0 = k === 0 ? 0 : k - 1, s1 = k;
+      const e = ease(f);
+      hx = cx(s0) + (cx(s1) - cx(s0))*e;
+      const y0 = tops[s0] - lip, y1 = tops[s1] - lip;
+      hy = y0 + (y1 - y0)*e - Math.sin(Math.PI*e)*h*0.08*(s0 === s1 ? 0 : 1);
+    }
+    if (p > 0.22){
+      const hs = Math.max(16, w*0.055);
+      g.save(); g.translate(hx, hy);
+      g.globalAlpha = ease((p - 0.22)/0.08);
+      g.fillStyle = "rgba(0,0,0,0.25)"; g.beginPath(); g.ellipse(0, 0, hs*0.55, hs*0.08, 0, 0, Math.PI*2); g.fill();
+      g.fillStyle = CORAL; g.fillRect(-hs*0.38, -hs*0.62, hs*0.76, hs*0.62);
+      g.fillStyle = "#9C3F2E"; g.beginPath(); g.moveTo(-hs*0.52, -hs*0.58); g.lineTo(0, -hs*1.02); g.lineTo(hs*0.52, -hs*0.58); g.closePath(); g.fill();
+      g.fillStyle = SAND; g.fillRect(-hs*0.10, -hs*0.32, hs*0.20, hs*0.32);
+      g.fillStyle = MINT; g.fillRect(hs*0.14, -hs*0.50, hs*0.14, hs*0.12);
+      g.restore();
+      g.globalAlpha = 1;
+      // caption next to house once it lands on the top step
+      if (hp >= 1){
+        const cp = ease((p - 0.80)/0.15);
+        g.globalAlpha = cp; g.textAlign = "center"; g.textBaseline = "bottom";
+        g.fillStyle = SAND; g.font = "600 " + Math.max(9, w*0.018*ts) + "px " + FONT;
+        g.fillText("供樓成本", hx, hy - hs*1.1);
+        g.globalAlpha = 1;
+      }
+    }
+
+    // street lamp on the right: the only thing that moves afterwards (glow breathes)
+    const lx = w*0.935, ly = h*0.20;
+    const breathe = (p >= 1 && !o.still) ? 0.5 + 0.5*Math.sin(time/900) : 0.6;
+    const lg = g.createRadialGradient(lx, ly, 0, lx, ly, w*(0.10 + 0.02*breathe));
+    lg.addColorStop(0, "rgba(233,224,211," + (0.30 + 0.12*breathe).toFixed(3) + ")"); lg.addColorStop(1, "rgba(233,224,211,0)");
+    g.fillStyle = lg; g.fillRect(lx - w*0.13, ly - w*0.13, w*0.26, w*0.26);
+    g.strokeStyle = "#0B5B67"; g.lineWidth = Math.max(2, w*0.006);
+    g.beginPath(); g.moveTo(lx, floor); g.lineTo(lx, ly + h*0.03); g.stroke();
+    g.fillStyle = SAND; g.beginPath(); g.arc(lx, ly + h*0.015, Math.max(3, w*0.010), 0, Math.PI*2); g.fill();
+    g.fillStyle = "#0B5B67"; g.fillRect(lx - w*0.016, ly - h*0.012, w*0.032, h*0.014);
+
+    g.textAlign = "left"; g.textBaseline = "alphabetic";
+  }
+  function draw(p, time){ scene(cv.getContext("2d"), w, h, p, time, {FONT: FONT, still: reduceMotion}); }
+  function loop(now){
+    if (t0 === null) t0 = now;
+    const p = Math.min(1, (now - t0)/3000);
+    draw(p, now);
+    raf = visible ? requestAnimationFrame(loop) : null;
+  }
+  function start(){ if (!raf) raf = requestAnimationFrame(loop); }
+  build();
+  if (reduceMotion) draw(1, 0); else start();
+  if ("IntersectionObserver" in window && !reduceMotion){
+    new IntersectionObserver(function(en){ visible = en[0].isIntersecting; if (visible) start(); }).observe(cv);
+  }
+  let rt; window.addEventListener("resize", function(){ clearTimeout(rt); rt = setTimeout(function(){ build(); if (reduceMotion || !raf) draw(1, performance.now()); }, 120); });
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(function(){ if (reduceMotion) draw(1,0); });
+  window.__heroScene = scene;
+})();
+</script>
+</body>
+</html>
